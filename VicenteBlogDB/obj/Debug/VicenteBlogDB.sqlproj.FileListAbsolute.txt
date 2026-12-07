@@ -1,0 +1,6 @@
+C:\Users\Rosji\source\repos\VicenteLE2\VicenteBlogDB\bin\Debug\VicenteBlogDB.dacpac
+C:\Users\Rosji\source\repos\VicenteLE2\VicenteBlogDB\bin\Debug\VicenteBlogDB.dll
+C:\Users\Rosji\source\repos\VicenteLE2\VicenteBlogDB\bin\Debug\VicenteBlogDB.pdb
+C:\Users\Rosji\source\repos\VicenteLE2\VicenteBlogDB\obj\Debug\VicenteBlogDB.sqlproj.AssemblyReference.cache
+C:\Users\Rosji\source\repos\VicenteLE2\VicenteBlogDB\obj\Debug\VicenteBlogDB.dll
+C:\Users\Rosji\source\repos\VicenteLE2\VicenteBlogDB\obj\Debug\VicenteBlogDB.pdb

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rosji\\source\\repos\\VicenteLE2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E732939-5DFD-4A44-92CD-BDDB536234D0}|BlogDataLibrary\\BlogDataLibrary.csproj|c:\\users\\rosji\\source\\repos\\vicentele2\\blogdatalibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E732939-5DFD-4A44-92CD-BDDB536234D0}|BlogDataLibrary\\BlogDataLibrary.csproj|solutionrelative:blogdatalibrary\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Rosji\\source\\repos\\VicenteLE2\\BlogDataLibrary\\Class1.cs",
+              "RelativeDocumentMoniker": "BlogDataLibrary\\Class1.cs",
+              "ToolTip": "C:\\Users\\Rosji\\source\\repos\\VicenteLE2\\BlogDataLibrary\\Class1.cs",
+              "RelativeToolTip": "BlogDataLibrary\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T12:24:27.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
